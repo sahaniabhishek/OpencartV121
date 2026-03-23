@@ -1,0 +1,49 @@
+2026-03-01 17:20:18 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-01 17:20:22 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-01 17:20:22 INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link..
+2026-03-01 17:20:23 INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link..
+2026-03-01 17:20:23 INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+2026-03-01 17:20:24 INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+2026-03-01 17:20:25 INFO  testCases.TC001_AccountRegistrationTest - ********Finished TC001_AccountRegistrationTest *******
+2026-03-01 17:39:47 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-01 17:39:51 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-01 17:39:51 INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link..
+2026-03-01 17:39:52 INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link..
+2026-03-01 17:39:52 INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+2026-03-01 17:39:53 INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+2026-03-01 17:39:53 INFO  testCases.TC001_AccountRegistrationTest - ********Finished TC001_AccountRegistrationTest *******
+2026-03-01 18:18:00 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-01 18:18:03 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-01 18:18:03 INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link..
+2026-03-01 18:18:05 INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link..
+2026-03-01 18:18:05 INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+2026-03-01 18:18:06 INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+2026-03-01 18:18:06 INFO  testCases.TC001_AccountRegistrationTest - ********Finished TC001_AccountRegistrationTest *******
+2026-03-02 12:27:10 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:27:16 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-02 12:27:16 INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link..
+2026-03-02 12:27:16 INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link..
+2026-03-02 12:27:16 INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+2026-03-02 12:27:17 INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+2026-03-02 12:27:17 INFO  testCases.TC001_AccountRegistrationTest - ********Finished TC001_AccountRegistrationTest *******
+2026-03-02 12:27:17 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:27:17 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-02 12:27:17 ERROR testCases.TC001_AccountRegistrationTest - Test failed
+2026-03-02 12:27:17 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:27:17 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-02 12:27:17 ERROR testCases.TC001_AccountRegistrationTest - Test failed
+2026-03-02 12:32:46 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:32:53 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-02 12:32:53 INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount link..
+2026-03-02 12:32:54 INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link..
+2026-03-02 12:32:54 INFO  testCases.TC001_AccountRegistrationTest - Providing customer details...
+2026-03-02 12:32:55 INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+2026-03-02 12:32:55 INFO  testCases.TC001_AccountRegistrationTest - ********Finished TC001_AccountRegistrationTest *******
+2026-03-02 12:32:55 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:32:55 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-02 12:32:55 ERROR testCases.TC001_AccountRegistrationTest - Test failed
+2026-03-02 12:32:55 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:32:55 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
+2026-03-02 12:32:55 ERROR testCases.TC001_AccountRegistrationTest - Test failed
+2026-03-02 12:33:33 INFO  testCases.TC001_AccountRegistrationTest - Logger initialized successfully
+2026-03-02 12:33:36 INFO  testCases.TC001_AccountRegistrationTest - ********Starting TC001_AccountRegistrationTest *******
